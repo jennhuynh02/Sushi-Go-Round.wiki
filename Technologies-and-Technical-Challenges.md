@@ -4,5 +4,3 @@
 + Library - for audio sound (will incorporate mute function)
 
 **Technical challenges will include:**
-
-+ **Debugging Log** -
